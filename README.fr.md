@@ -16,9 +16,9 @@
 
 ## Sessions
 
-- **Bases des agents.** Quatre exercices dans n8n, d'un premier agent conversationnel à un agent qui consulte une base documentaire (RAG) et cherche sur le web. Le dernier montre pourquoi un agent seul à huit outils échoue là où un agent principal avec deux sous-agents réussit.
+- **Bases des agents.** Quatre exercices dans n8n, d'un premier agent conversationnel à un agent qui consulte une base documentaire (RAG : génération augmentée par recherche documentaire) et cherche sur le web. Le dernier montre pourquoi un agent seul à huit outils échoue là où un agent principal avec deux sous-agents réussit.
 - **Orchestration.** Sur une entreprise fictive, un agent principal confie le travail à six sous-agents spécialisés, regroupés en équipes. Le rapport de chaque groupe part dans une galerie commune où la classe vote.
-- **Conception d'application.** Chaque groupe ouvre un terminal dans son navigateur avec un seul mot de passe et va, avec Claude Code (un agent de programmation qui écrit le code à leur place), d'une idée en une phrase à une carte d'architecture, des pistes de design, une maquette interactive avec ses histoires utilisateur et une présentation en un lien.
+- **Conception d'application.** Chaque groupe ouvre un terminal dans son navigateur avec un seul mot de passe et va, avec Claude Code (un agent de programmation qui écrit le code à leur place), d'une idée en une phrase à une carte d'architecture, des pistes de design, une maquette interactive avec ses récits utilisateur (*user stories*) et une présentation en un lien.
 - **Quiz à étapes.** L'étape suivante se débloque avec un code projeté par l'instructeur ; un classement s'affiche en direct.
 
 ## Architecture
@@ -37,7 +37,7 @@
 - **Matériel.** 19 workflows n8n avec un serveur de secours en miroir, quatre terminaux de groupe, un support de 21 diapositives, des tutoriels et des vidéos d'exercices.
 - **Retours.** Sondage de l'ensemble du cours, 11 répondants : 9 recommanderaient le cours, 2 sont neutres ; tous jugent excellentes les qualités de présentation des instructeurs (55 % tout à fait d'accord).
 - **Aujourd'hui.** Le serveur n8n principal et les terminaux de groupe sont arrêtés ; le serveur n8n de secours de l'école tourne toujours. Le matériel et le travail des participants restent privés.
-- **Pile.** n8n, Groq, Tavily, Ollama (embeddings), `ttyd`, `tmux`, Docker, Traefik, Node.js, Claude Code, Google Apps Script, Slidev.
+- **Pile.** n8n (workflows d'agents visuels), Groq (modèles hébergés : gpt-oss-120b, llama-3.3-70b), Tavily (recherche web), Ollama (vecteurs de la base documentaire), `ttyd` et `tmux` (un terminal persistant dans le navigateur), Docker, Traefik (proxy inverse), Node.js, Claude Code, Google Apps Script (quiz, classement et galerie), Slidev (diapositives).
 
 ---
 
