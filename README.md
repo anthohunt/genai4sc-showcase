@@ -1,43 +1,44 @@
 **English** · [Français](README.fr.md)
 
-**Anthony Hunt** · [Project page on ingevision.cloud](https://ingevision.cloud/?lang=en&p=genai4sc) · [LinkedIn](https://www.linkedin.com/in/anthony-hunt-3948a9196) · [GitHub profile](https://github.com/anthohunt)
+# GenAI4SC: AI agents for supply chain
 
-> Showcase repository: the code and data of this project are private; this README describes it.
+**Supply chain professionals build AI agents live, without writing code.** My three sessions in GenAI4SC, an international 9-session course: I prepared and taught all three, two with a co-instructor.
 
-# GenAI4SC course: AI agents for supply chain
+![Real captures from the three sessions: an n8n agent with eight tools fails, a main agent with sub-agents succeeds, the class votes on the board memo, then Claude Code takes a group from an idea to an architecture map, a mockup and a presentation, while the course architecture lights up step by step](docs/demo.webp)
 
-An international course for supply chain professionals, in 9 two-hour sessions, for which I prepared and taught the three sessions on agents, two of them co-taught.
+<details><summary>French version</summary>
 
-## The problem
+![Vraies captures des trois sessions : un agent n8n à huit outils échoue, un agent principal avec des sous-agents réussit, la classe vote sur le rapport, puis Claude Code mène un groupe d'une idée à une carte d'architecture, une maquette et une présentation, pendant que l'architecture du cours s'allume étape par étape](docs/demo.fr.webp)
 
-Supply chain professionals hear about AI agents, but few have built one. This course has them build, live, agents that search documents, query the web and split the work between them. The guiding principle: start from the business decision, not from the technology. Participants do not need to know how to code.
+</details>
 
-## How it works
+*Instructor demos recorded in n8n, course material, and the app-design steps on the course example.*
 
-- Session on agent foundations: four exercises in n8n, from a first conversational agent to an agent that queries a document base (RAG) and searches the web.
-- Session on orchestration: a main agent hands work to six specialised sub-agents (analysis, web research, document base, charts, report writing, quality control), grouped into teams, on a fictional company case.
-- Session on application design: each group opens a terminal in its browser with a single password and works with a coding agent through a light pipeline: idea, architecture map, interactive mockup, user stories, final presentation.
-- An online step-by-step quiz goes with the exercises: the next step unlocks with a code given by the instructor, and a leaderboard updates live.
+## Sessions
 
-## What is built
+- **Agent foundations.** Four n8n exercises, from a first chat agent to one that reads a document base (RAG) and searches the web. The last one shows why one agent with eight tools fails where a main agent with two sub-agents succeeds.
+- **Orchestration.** On a fictional company, a main agent hands the work to six specialised sub-agents grouped into teams. Each group's brief goes to a shared gallery where the class votes.
+- **App design.** Each group opens a terminal in its browser with one password and goes, with Claude Code, from a one-line idea to an architecture map, design directions, an interactive mockup with its user stories, and a one-link presentation.
+- **Step-by-step quiz.** The next step unlocks with a code the instructor projects; a leaderboard updates live.
 
-Course delivered in full: 9 sessions. Material delivered:
+## Architecture
 
-- 19 n8n workflows for the first two sessions (exercises, solutions, six sub-agents, six teams), with a mirrored backup server.
-- Four web terminals, one per group: the session stays open after a page reload, and only one agent runs per group whatever the number of students.
-- A 21-slide deck for the orchestration session, tutorials and exercise videos.
+![GenAI4SC architecture: participant groups build and run agents on an n8n server, where a main agent delegates to sub-agent teams that query a document base and call Groq and Tavily; the brief goes to an Apps Script gallery next to the step quiz; for app design each group opens a terminal running Claude Code that publishes a public page](docs/architecture.svg)
 
-End-of-course survey (11 respondents): 9 would recommend the course, 2 are neutral; 100% rate the instructors' presentation skills as excellent.
+<details><summary>French version</summary>
 
-## What is public
+![Architecture de GenAI4SC : les groupes construisent et lancent des agents sur un serveur n8n, où un agent principal délègue à des équipes de sous-agents qui consultent une base documentaire et appellent Groq et Tavily ; le rapport part dans une galerie Apps Script à côté du quiz à étapes ; pour la conception d'appli, chaque groupe ouvre un terminal avec Claude Code qui publie une page publique](docs/architecture.fr.svg)
 
-This page is public. The course material, the workflows and the students' terminals remain private.
+</details>
 
-## Tech stack
+## Delivered
 
-- n8n
-- Models served by Groq (gpt-oss-120b, llama-3.3-70b); embeddings with Ollama
-- Tavily (web search, over MCP)
-- `ttyd`, `tmux`, Docker, Traefik, Node.js
-- Google Apps Script (quiz and leaderboard)
-- Slidev (slides)
+- **Course.** Given in full in spring 2026, online: 9 two-hour sessions.
+- **Material.** 19 n8n workflows with a mirrored backup server, four group terminals, a 21-slide deck, tutorials and exercise videos.
+- **Feedback.** Whole-course survey, 11 respondents: 9 would recommend the course, 2 are neutral; all agree the instructors' presentation skills were excellent (55% strongly).
+- **Now.** The main n8n server and the group terminals are stopped; the school's backup n8n server still runs. Material and participants' work stay private.
+- **Stack.** n8n, Groq, Tavily, Ollama (embeddings), `ttyd`, `tmux`, Docker, Traefik, Node.js, Claude Code, Google Apps Script, Slidev.
+
+---
+
+**Anthony Hunt** · [ingevision.cloud](https://ingevision.cloud/?lang=en&p=genai4sc) · [LinkedIn](https://www.linkedin.com/in/anthony-hunt-3948a9196) · [GitHub](https://github.com/anthohunt)
