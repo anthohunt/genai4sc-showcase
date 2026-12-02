@@ -11,8 +11,14 @@ ROOT = Path(__file__).resolve().parent.parent
 READMES = {"en": ROOT / "README.md", "fr": ROOT / "README.fr.md"}
 IMAGE_RE = re.compile(r"!\[([^\]]*)\]\(([^)\s]+)\)")
 LINK_RE = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)\)")
-# Review notes quote the findings they fix, so they are excluded from the private-data scan.
-SCAN_EXCLUDE = {"docs/audit-0212.md", "docs/revue-0212.FINI.md", ".claude/settings.json"}
+# Review notes quote the findings they fix and this file holds the patterns themselves,
+# so they are excluded from the private-data scan.
+SCAN_EXCLUDE = {
+    "docs/audit-0212.md",
+    "docs/revue-0212.FINI.md",
+    ".claude/settings.json",
+    "tests/test_showcase.py",
+}
 
 
 def text(path):
