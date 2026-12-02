@@ -2,7 +2,7 @@
 
 # GenAI4SC : agents d'IA pour la supply chain
 
-**Des professionnels de la supply chain construisent des agents d'IA en direct, sans écrire de code.** Mes trois sessions dans GenAI4SC, un cours international en 9 sessions : je les ai préparées et données, deux en binôme.
+**Des professionnels de la supply chain construisent des agents d'IA en direct, sans écrire de code.** Mes trois sessions dans GenAI4SC, un cours international en 9 sessions : je les ai préparées et données, deux d'entre elles en binôme ; les six autres sessions ont été données par d'autres intervenants.
 
 ![Vraies captures des trois sessions en anglais : un agent n8n à huit outils échoue, un agent principal avec des sous-agents réussit, la classe vote sur le rapport, puis Claude Code mène un groupe d'une idée à une carte d'architecture, une maquette et une présentation, pendant que l'architecture du cours s'allume étape par étape](docs/demo.webp)
 
@@ -18,7 +18,7 @@
 
 - **Bases des agents.** Quatre exercices dans n8n, d'un premier agent conversationnel à un agent qui consulte une base documentaire (RAG) et cherche sur le web. Le dernier montre pourquoi un agent seul à huit outils échoue là où un agent principal avec deux sous-agents réussit.
 - **Orchestration.** Sur une entreprise fictive, un agent principal confie le travail à six sous-agents spécialisés, regroupés en équipes. Le rapport de chaque groupe part dans une galerie commune où la classe vote.
-- **Conception d'application.** Chaque groupe ouvre un terminal dans son navigateur avec un seul mot de passe et va, avec Claude Code, d'une idée en une phrase à une carte d'architecture, des pistes de design, une maquette interactive avec ses histoires utilisateur et une présentation en un lien.
+- **Conception d'application.** Chaque groupe ouvre un terminal dans son navigateur avec un seul mot de passe et va, avec Claude Code (un agent de programmation qui écrit le code à leur place), d'une idée en une phrase à une carte d'architecture, des pistes de design, une maquette interactive avec ses histoires utilisateur et une présentation en un lien.
 - **Quiz à étapes.** L'étape suivante se débloque avec un code projeté par l'instructeur ; un classement s'affiche en direct.
 
 ## Architecture

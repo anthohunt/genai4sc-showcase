@@ -2,7 +2,7 @@
 
 # GenAI4SC: AI agents for supply chain
 
-**Supply chain professionals build AI agents live, without writing code.** My three sessions in GenAI4SC, an international 9-session course: I prepared and taught all three, two with a co-instructor.
+**Supply chain professionals build AI agents live, without writing code.** My three sessions in GenAI4SC, an international 9-session course: I prepared and taught all three, two of them with a co-instructor; the other six sessions were taught by other instructors.
 
 ![Real captures from the three sessions: an n8n agent with eight tools fails, a main agent with sub-agents succeeds, the class votes on the board memo, then Claude Code takes a group from an idea to an architecture map, a mockup and a presentation, while the course architecture lights up step by step](docs/demo.webp)
 
@@ -18,7 +18,7 @@
 
 - **Agent foundations.** Four n8n exercises, from a first chat agent to one that reads a document base (RAG) and searches the web. The last one shows why one agent with eight tools fails where a main agent with two sub-agents succeeds.
 - **Orchestration.** On a fictional company, a main agent hands the work to six specialised sub-agents grouped into teams. Each group's brief goes to a shared gallery where the class votes.
-- **App design.** Each group opens a terminal in its browser with one password and goes, with Claude Code, from a one-line idea to an architecture map, design directions, an interactive mockup with its user stories, and a one-link presentation.
+- **App design.** Each group opens a terminal in its browser with one password and goes, with Claude Code (a coding agent that writes the code for them), from a one-line idea to an architecture map, design directions, an interactive mockup with its user stories, and a one-link presentation.
 - **Step-by-step quiz.** The next step unlocks with a code the instructor projects; a leaderboard updates live.
 
 ## Architecture
