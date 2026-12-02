@@ -41,4 +41,6 @@
 
 ---
 
-**Anthony Hunt** · [ingevision.cloud](https://ingevision.cloud/?lang=en&p=genai4sc) · [LinkedIn](https://www.linkedin.com/in/anthony-hunt-3948a9196) · [GitHub](https://github.com/anthohunt)
+**Anthony Hunt** · [Project page](https://ingevision.cloud/en/?p=genai4sc) · [LinkedIn](https://www.linkedin.com/in/anthony-hunt-3948a9196) · [GitHub](https://github.com/anthohunt)
+
+Text, diagrams and captures © Anthony Hunt, all rights reserved. The course material and the participants' work are not published here.
